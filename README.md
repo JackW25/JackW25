@@ -1,12 +1,7 @@
 # 👋 Hi there!
 
-I am an HS student in Vancouver BC, self taught in NodeJS, HTML, Electron, & DiscordJS with over 3 years experience
+I am a self-taught, 18-year-old full stack developer from Canada. I have experience in NodeJS, Java, and HTML. I have over 5 years experience with Node, server systems, and API's including Google API and Discord.
 
-# A Bit About Me
-- I am an HS student in Vancouver, BC
-- Lover of Psych and Classic rock
-
-Hallo! Ik spreek een beetje Nederlands!
 
 # Some Projects:
   [RezFile](https://www.rezfile.net)  
