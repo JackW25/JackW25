@@ -1,6 +1,6 @@
 # 👋 Hi there!
 
-I am a self-taught, 18-year-old full stack developer from Canada. I have experience in NodeJS, Java, and HTML. 
+I am a self-taught, 19-year-old full stack developer from Canada. I have experience in NodeJS, Java, and HTML. 
 I have over 5 years experience with Node, server systems, and API's including Google API and Discord.
 
 
