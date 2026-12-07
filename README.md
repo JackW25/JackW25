@@ -3,7 +3,10 @@
 I am a self-taught, 19-year-old full stack developer from Canada. I have experience in NodeJS, Java, and HTML. 
 I have over 5 years experience with Node, server systems, and API's including Google API and Discord.
 
-I frequently help to localize apps into Icelandic and other languages. Feel free to reach out!
+Hyperpolyglot and speaker of 9 languages including: English, Spanish, Dutch, Icelandic, Mandarin Chinese, Korean, Te Reo Maori, American Sign Language, and French
+I help to localize and translate apps into Icelandic and other languages
+
+[Ciderapp](https://github.com/ciderapp/Cider-2) translator into Icelandic
 
 
 
