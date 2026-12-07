@@ -7,7 +7,9 @@ Hyperpolyglot and speaker of 9 languages including: English, Spanish, Dutch, Ice
 I help to localize and translate apps into Icelandic and other languages
 
 [Ciderapp](https://cider.sh/) translator for Icelandic
-[Fluxer](https://fluxer.com/)) translator for Icelandic
+
+[Fluxer](https://fluxer.com/) translator for Icelandic
+
 [Morphe](https://morphe.software/) translator for Icelandic
 
 
